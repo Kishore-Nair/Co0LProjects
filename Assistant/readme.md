@@ -1,0 +1,14 @@
+# What issue does it solve?
+- memory to keep track of things
+- remainder
+- connect to your apps directly and fetches the daily tasks (LC daily question etc)
+- creates a progress tracking chart
+- AI agents for interviews
+- fetches research articles
+- prioritizes task
+- very minimal UI no distraction
+- able to connect to calendar 
+- interactive checklist, ask instead of list
+- less overwhelming
+- supported apps include Leetcode, Strava (brainstorming required)
+- 
